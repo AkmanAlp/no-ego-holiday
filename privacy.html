@@ -1,8 +1,325 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>Privacy Policy - No Ego Holiday</title></head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — NoEgoHoliday Studio Manager</title>
+  <meta name="description" content="Privacy Policy for NoEgoHoliday and NoEgoHoliday Studio Manager, including Pinterest API data handling, retention, security, and user rights." />
+  <style>
+    :root {
+      --bg: #0d0e11;
+      --surface: #14171e;
+      --border: #252a36;
+      --accent: #ccff00;
+      --text: #f4f4f5;
+      --muted: #9ca3af;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+      background: rgba(13, 14, 17, 0.92);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+
+    .brand:hover { text-decoration: none; }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      background: rgba(204, 255, 0, 0.12);
+      border: 1px solid rgba(204, 255, 0, 0.45);
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.92rem;
+    }
+
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+
+    main {
+      padding: 48px 0 64px;
+    }
+
+    .policy-header {
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: rgba(204, 255, 0, 0.08);
+      border: 1px solid rgba(204, 255, 0, 0.35);
+      padding: 3px 10px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .policy-section {
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      font-size: 1.18rem;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    ul {
+      margin: 8px 0 14px 22px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    li { margin-bottom: 8px; }
+    strong { color: var(--text); }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85em;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--accent);
+    }
+
+    .highlight-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+
+    .highlight-box p:last-child,
+    .highlight-box ul:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+  </style>
+</head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p>This personal creator application is used exclusively by the account owner to publish original 3D design renders and showcase videos to their own Pinterest boards. No third-party user data is collected, stored, or shared.</p>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark">NH</span>
+        <span>NoEgoHoliday</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html">Home</a>
+        <a href="./index.html#studio-manager">Studio Manager</a>
+        <a href="./index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="policy-header">
+      <span class="eyebrow">Legal & API Compliance</span>
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        Effective Date: December 11, 2026  |  Operator: NoEgoHoliday (Alp Akman)
+      </div>
+    </div>
+
+    <div class="policy-section">
+      <h2>1. Overview & Scope</h2>
+      <p>
+        This Privacy Policy explains how <strong>NoEgoHoliday</strong> ("we", "our", or "us") handles information in connection with our website (<code>https://akmanalp.github.io/no-ego-holiday/</code>) and our internal content management application, <strong>NoEgoHoliday Studio Manager</strong> ("the App").
+      </p>
+      <p>
+        NoEgoHoliday Studio Manager is a private, single-account content marketing, Pin scheduling, and campaign measurement tool operated exclusively by the owner of the NoEgoHoliday Pinterest Business account. The App is not offered to the general public, does not support third-party user registration, and does not collect personal information from website visitors.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>2. Information Accessed Through the Pinterest API</h2>
+      <p>
+        When authorized by the NoEgoHoliday account owner via Pinterest's official OAuth 2.0 flow, the App accesses only the minimum data necessary for its stated functions using limited scopes (<code>user_accounts:read</code>, <code>boards:read</code>, <code>pins:read</code>, and <code>pins:write</code>):
+      </p>
+      <ul>
+        <li><strong>Account & Board Metadata:</strong> Basic business account identifier and the list of boards owned by the authorized account so the creator can choose the exact destination board for each Pin.</li>
+        <li><strong>Pin Publishing Data:</strong> Original product images/videos, titles, descriptions, and destination links authored and manually approved by the account owner before creating a Pin.</li>
+        <li><strong>Campaign Analytics:</strong> Pin-level performance metrics (impressions, saves, outbound clicks) for the authorized account's own Pins, used solely for internal campaign reporting.</li>
+      </ul>
+      <p>
+        The App never solicits, collects, or stores Pinterest passwords, session cookies, or login credentials, and never accesses data belonging to other Pinterest users.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>3. How Information Is Used</h2>
+      <p>Information accessed via the Pinterest API is used strictly to:</p>
+      <ul>
+        <li>Display the authorized account owner's Pinterest boards during Pin creation.</li>
+        <li>Publish or schedule individual original Pins only after the account owner explicitly selects the destination board and manually reviews and approves each Pin.</li>
+        <li>Report Pin-level campaign performance metrics directly to the authorized account owner.</li>
+      </ul>
+    </div>
+
+    <div class="policy-section">
+      <h2>4. Strict Data Restrictions & Pinterest Policy Commitments</h2>
+      <div class="highlight-box">
+        <ul>
+          <li><strong>No AI or Machine Learning Training:</strong> No Pinterest data, content, analytics, or Pinterest Materials are ever used to train, fine-tune, evaluate, or otherwise improve or develop any artificial intelligence or machine learning models.</li>
+          <li><strong>No Data Selling, Sharing, or Advertising Brokers:</strong> We never sell, rent, transfer, or share Pinterest API data with any third party, external advertising network, or data broker.</li>
+          <li><strong>No Cross-Service Data Combination:</strong> Pinterest account data is kept strictly isolated and is never combined with data from other people's accounts or with data from other social platforms or services.</li>
+          <li><strong>No Scraping or Unauthorized Storage:</strong> We do not scrape Pinterest. Except for permitted campaign analytics regarding our own authorized account, we do not persistently store information retrieved from the Pinterest API; board and account metadata are requested live from the API when needed.</li>
+          <li><strong>No Unattended Automation:</strong> Every Pin action requires explicit, individual review and confirmation by the account owner.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="policy-section">
+      <h2>5. Storage & Security</h2>
+      <p>
+        OAuth 2.0 access tokens and API credentials are stored locally on the account owner's private workstation in restricted configuration files and are never exposed publicly or transmitted to third-party servers. All communication with Pinterest APIs occurs over encrypted HTTPS/TLS connections.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>6. Data Retention, Revocation & Deletion</h2>
+      <p>
+        Access tokens are retained only while the authorized account remains connected to the App. Permitted internal campaign analytics for the authorized account are retained locally only for as long as needed for internal reporting.
+      </p>
+      <p>You may revoke access and delete all stored data at any time by:</p>
+      <ul>
+        <li>Revoking <strong>NoEgoHoliday Studio Manager</strong> under <em>Pinterest Settings → Security and logins → Apps</em>, and/or</li>
+        <li>Disconnecting Pinterest inside the App, which immediately deletes local OAuth tokens, and deleting any locally stored analytics records, or</li>
+        <li>Sending a deletion or privacy request to <a href="mailto:noegoholiday@gmail.com">noegoholiday@gmail.com</a> (processed within 7 business days).</li>
+      </ul>
+    </div>
+
+    <div class="policy-section">
+      <h2>7. Website Cookies & Analytics</h2>
+      <p>
+        Our static GitHub Pages site (<code>akmanalp.github.io/no-ego-holiday/</code>) does not set tracking cookies, does not run advertising pixels, and does not collect personal data from visitors. Standard server access logs may be processed by GitHub Pages in accordance with GitHub's own privacy statement.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>8. Children's Privacy</h2>
+      <p>
+        Our website and the App are not directed to individuals under the age of 13 (or the minimum age required by applicable local law), and we do not knowingly collect any personal information from children.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>9. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect legal, operational, or API requirement changes. Any updates will be posted on this page with a revised effective date.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>10. Contact Information</h2>
+      <p>
+        If you have any questions, concerns, or requests regarding this Privacy Policy or how Pinterest API data is handled, please contact:
+      </p>
+      <p>
+        <strong>Controller:</strong> NoEgoHoliday (Alp Akman)<br />
+        <strong>Email:</strong> <a href="mailto:noegoholiay@gmail.com">noegoholiday@gmail.com</a><br />
+        <strong>Website:</strong> <a href="https://akmanalp.github.io/no-ego-holiday/">https://akmanalp.github.io/no-ego-holiday/</a>
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 NoEgoHoliday. All rights reserved.</span>
+      <div>
+        <a href="./index.html">← Back to Home</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
