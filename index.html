@@ -1,9 +1,323 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>No Ego Holiday - 3D Design Portfolio</title></head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NoEgoHoliday — 3D Design Studio & Studio Manager</title>
+  <meta name="description" content="NoEgoHoliday is an independent 3D design studio creating original 3D-printable hairpins, hair brooches, and sculptural accessories." />
+  <style>
+    :root {
+      --bg: #0d0e11;
+      --surface: #14171e;
+      --border: #252a36;
+      --accent: #ccff00;
+      --text: #f4f4f5;
+      --muted: #9ca3af;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+      background: rgba(13, 14, 17, 0.92);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      background: rgba(204, 255, 0, 0.12);
+      border: 1px solid rgba(204, 255, 0, 0.45);
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.92rem;
+    }
+
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+
+    .hero {
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: rgba(204, 255, 0, 0.08);
+      border: 1px solid rgba(204, 255, 0, 0.35);
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      line-height: 1.18;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 680px;
+      font-size: 1.05rem;
+      margin-bottom: 28px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #090a0d;
+    }
+
+    .btn-primary:hover { opacity: 0.9; text-decoration: none; }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover { border-color: var(--accent); text-decoration: none; }
+
+    section {
+      padding: 48px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      margin-bottom: 24px;
+      max-width: 720px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .app-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 24px;
+    }
+
+    .app-box ul {
+      margin: 14px 0 0 20px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .app-box li { margin-bottom: 8px; }
+    .app-box strong { color: var(--text); }
+
+    .compliance-note {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+  </style>
+</head>
 <body>
-  <h1>No Ego Holiday</h1>
-  <p>Original 3D printable sculptures, hair accessories, and digital design showcase.</p>
-  <p><a href="https://www.patreon.com/cw/NoEgoHoliday">Patreon</a> | <a href="privacy.html">Privacy Policy</a></p>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-mark">NH</span>
+        <span>NoEgoHoliday</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#studio">Portfolio</a>
+        <a href="#studio-manager">Studio Manager App</a>
+        <a href="#contact">Contact</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Independent 3D Design Studio</span>
+      <h1>Original 3D-Printable Sculptures & Wearable Hair Accessories</h1>
+      <p>
+        NoEgoHoliday designs and publishes original digital 3D models (STL & 3MF files) for makers and collectors—specializing in sculpted hairpins, hair brooches, decorative combs, and fantasy-inspired desk pieces.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://www.patreon.com/NoEgoHoliday" target="_blank" rel="noopener">Explore Patreon Library</a>
+        <a class="btn btn-secondary" href="https://www.pinterest.com/noegoholiday/" target="_blank" rel="noopener">Pinterest Business Profile</a>
+        <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+      </div>
+    </section>
+
+    <section id="studio">
+      <h2>Design Focus</h2>
+      <p class="section-lead">
+        Every piece is sculpted in-house, test-printed on FDM hardware, and photographed directly in our studio before release.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>Sculpted Hairpins & Kanzashi</h3>
+          <p>Lightweight, print-ready hair sticks and brooches inspired by marine life, botanical motifs, and classic gothic ornamentation.</p>
+        </div>
+        <div class="card">
+          <h3>Collectible Figures & Planters</h3>
+          <p>Detailed sculptural pieces engineered for clean multi-color and single-color home 3D printing with minimal post-processing.</p>
+        </div>
+        <div class="card">
+          <h3>Creator Portfolio & Releases</h3>
+          <p>Weekly STL releases, print profiles, and original product photography shared across our official creator channels.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio-manager">
+      <h2>NoEgoHoliday Studio Manager</h2>
+      <p class="section-lead">
+        NoEgoHoliday Studio Manager is our internal content marketing, Pin scheduling, and campaign measurement tool operated solely by the NoEgoHoliday account owner.
+      </p>
+      <div class="app-box">
+        <h3>How the Pinterest API Integration Works</h3>
+        <ul>
+          <li><strong>Single-Account Internal Use:</strong> Connects exclusively to the verified NoEgoHoliday Pinterest Business account via official OAuth 2.0 authorization. No third-party users or public sign-ups exist.</li>
+          <li><strong>Explicit Per-Pin Approval:</strong> The creator manually selects the destination Pinterest Board, reviews the media, title, description, and product link, and individually confirms each Pin before publishing or scheduling.</li>
+          <li><strong>Campaign Measurement:</strong> Reads Pin-level performance metrics (impressions, saves, and outbound clicks) strictly for internal portfolio reporting on the account owner's own content.</li>
+          <li><strong>Local Credential Storage:</strong> All API tokens and credentials are stored locally and are never shared with third parties.</li>
+        </ul>
+        <p class="compliance-note">
+          <strong>Data & Policy Commitment:</strong> NoEgoHoliday Studio Manager does not scrape Pinterest, does not combine Pinterest account data with third-party services, does not sell or share Pinterest data, and does not use any Pinterest data or materials to train, fine-tune, or improve AI or machine learning models. Full details are available in our <a href="./privacy.html">Privacy Policy</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact & Ownership</h2>
+      <p class="section-lead">
+        NoEgoHoliday is independently owned and operated by Alp Akman. For inquiries regarding our 3D designs, licensing, or data privacy practices, please reach out directly:
+      </p>
+      <p>
+        <strong>Email:</strong> <a href="mailto:noegoholiday@gmail.com">noegoholiday@gmail.com</a><br />
+        <strong>Patreon:</strong> <a href="https://www.patreon.com/NoEgoHoliday" target="_blank" rel="noopener">patreon.com/NoEgoHoliday</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 NoEgoHoliday. All rights reserved.</span>
+      <div>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
